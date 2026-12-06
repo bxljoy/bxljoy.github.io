@@ -1,7 +1,6 @@
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
-import config from "@/config";
 
 export const BLOG_PATH = "src/content/posts";
 
@@ -9,7 +8,10 @@ const posts = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: `./${BLOG_PATH}` }),
   schema: ({ image }) =>
     z.object({
-      author: z.string().default(config.site.author),
+      // No default here: parsed entries are cached, so a default baked in at
+      // parse time would outlive a change to `site.author`. Readers fall back
+      // to `config.site.author` instead.
+      author: z.string().optional(),
       pubDatetime: z.date(),
       modDatetime: z.date().optional().nullable(),
       title: z.string(),

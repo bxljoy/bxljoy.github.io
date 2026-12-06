@@ -143,7 +143,8 @@ export const GET: APIRoute = async ({ props, url }) => {
                                       overflow: "hidden",
                                       fontWeight: "bold",
                                     },
-                                    children: props.data.author,
+                                    children:
+                                      props.data.author ?? config.site.author,
                                   },
                                 },
                               ],
