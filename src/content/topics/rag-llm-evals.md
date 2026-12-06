@@ -4,4 +4,5 @@ description: "Building a retrieval-augmented answer system and measuring it: chu
 order: 6
 posts:
   - rag-retrieval-pipeline-pgvector
+  - rag-evals-golden-set-and-eval-layers
 ---
