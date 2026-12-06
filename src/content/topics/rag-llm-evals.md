@@ -5,4 +5,5 @@ order: 6
 posts:
   - rag-retrieval-pipeline-pgvector
   - rag-evals-golden-set-and-eval-layers
+  - hybrid-retrieval-bm25-rrf-reranking
 ---
