@@ -7,4 +7,5 @@ posts:
   - rag-evals-golden-set-and-eval-layers
   - hybrid-retrieval-bm25-rrf-reranking
   - eval-driven-development-holdout-lifecycle
+  - law-section-points-as-chunks-and-rrf-lead
 ---
