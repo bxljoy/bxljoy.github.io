@@ -9,4 +9,5 @@ posts:
   - eval-driven-development-holdout-lifecycle
   - law-section-points-as-chunks-and-rrf-lead
   - llm-judge-calibration-and-human-labels
+  - eval-item-regression-noise-and-wrong-reference
 ---
