@@ -1,0 +1,7 @@
+---
+title: "RAG & LLM Evals"
+description: "Building a retrieval-augmented answer system and measuring it: chunks, embeddings, hybrid search, golden sets, and judges."
+order: 6
+posts:
+  - rag-retrieval-pipeline-pgvector
+---
