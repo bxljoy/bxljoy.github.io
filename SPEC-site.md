@@ -147,7 +147,7 @@ A single call site (topic map page `getStaticPaths` or a shared loader) throws w
 
 ## Decisions
 
-- **Site title:** Alex Bao's Blog · author: Alex Bao
+- **Site title:** Xiaolei Bao's Blog · author: Xiaolei Bao
 - **Socials:** GitHub https://github.com/bxljoy · LinkedIn https://www.linkedin.com/in/xiaolei-bao-aa4b7b257/
 - **First post:** adapted by hand from `database-isolation-levels-mvcc-and-anomalies`
 

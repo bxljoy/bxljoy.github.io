@@ -4,7 +4,7 @@
 
 ## Objective
 
-Turn "a vault note → a published post" into a repeatable procedure with the same rules every time, replacing the manual steps used for posts 1 and 2. Alex stays in control: the skill recommends and drafts; only Alex publishes.
+Turn "a vault note → a published post" into a repeatable procedure with the same rules every time, replacing the manual steps used for posts 1 and 2. Xiaolei stays in control: the skill recommends and drafts; only Xiaolei publishes.
 
 ## Commands
 

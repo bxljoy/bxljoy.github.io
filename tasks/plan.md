@@ -1,4 +1,4 @@
-# Implementation Plan: `site` — Alex Bao's Blog
+# Implementation Plan: `site` — Xiaolei Bao's Blog
 
 Spec: [`SPEC-site.md`](../SPEC-site.md) · Tasks: [`todo.md`](todo.md)
 

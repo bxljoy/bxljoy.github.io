@@ -3,10 +3,10 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://bxljoy.github.io/",
-    title: "Alex Bao's Blog",
+    title: "Xiaolei Bao's Blog",
     description:
       "Notes on backend engineering, databases, distributed systems, and AI coding agents — organized as learning paths.",
-    author: "Alex Bao",
+    author: "Xiaolei Bao",
     profile: "https://github.com/bxljoy",
     lang: "en",
     timezone: "Europe/Stockholm",

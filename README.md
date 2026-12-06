@@ -1,4 +1,4 @@
-# Alex Bao's Blog
+# Xiaolei Bao's Blog
 
 Source for https://bxljoy.github.io — posts organized as topic reading paths.
 

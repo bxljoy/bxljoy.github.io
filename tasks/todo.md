@@ -6,16 +6,16 @@ Plan: [`plan.md`](plan.md) · Spec: [`../SPEC-site.md`](../SPEC-site.md)
 
 ## Task 1: Scaffold AstroPaper with site identity
 
-**Description:** Copy AstroPaper v6.1 into this directory (no upstream git history), remove demo content, set identity (Alex Bao's Blog, author, URL `https://bxljoy.github.io/`, timezone, socials GitHub + LinkedIn + mail), disable "edit post", trim share links to LinkedIn/X/mail, add `.nvmrc` (`24`), `git init` on `main`. Keep SPEC/tasks files.
+**Description:** Copy AstroPaper v6.1 into this directory (no upstream git history), remove demo content, set identity (Xiaolei Bao's Blog, author, URL `https://bxljoy.github.io/`, timezone, socials GitHub + LinkedIn + mail), disable "edit post", trim share links to LinkedIn/X/mail, add `.nvmrc` (`24`), `git init` on `main`. Keep SPEC/tasks files.
 
 **Acceptance criteria:**
 - [x] No AstroPaper demo posts or "Mingalaba"/AstroPaper copy remain on any page
-- [x] `astro-paper.config.ts` reflects Alex Bao's identity and socials
+- [x] `astro-paper.config.ts` reflects Xiaolei Bao's identity and socials
 - [x] Initial commit on `main`
 
 **Verification:**
 - [x] `pnpm install && pnpm build` succeeds (Node 24, pnpm via corepack)
-- [x] `pnpm dev` → header shows "Alex Bao's Blog", footer socials link to GitHub + LinkedIn
+- [x] `pnpm dev` → header shows "Xiaolei Bao's Blog", footer socials link to GitHub + LinkedIn
 
 **Dependencies:** None
 **Files likely touched:** `astro-paper.config.ts`, `src/content/posts/*` (deleted), `src/pages/index.astro` (hero text only), `src/content/pages/about.*`, `.nvmrc`
@@ -125,7 +125,7 @@ Plan: [`plan.md`](plan.md) · Spec: [`../SPEC-site.md`](../SPEC-site.md)
 **Acceptance criteria:**
 - [x] Homepage shows every non-empty topic as a card in `order`
 - [x] "Topics" nav item active on `/` and `/topics/*`
-- [x] Recruiter test: within one screen at 375px, you can see who Alex is and at least the first topic card
+- [x] Recruiter test: within one screen at 375px, you can see who Xiaolei is and at least the first topic card
 
 **Verification:**
 - [x] `pnpm build && pnpm preview` at desktop and 375px width
