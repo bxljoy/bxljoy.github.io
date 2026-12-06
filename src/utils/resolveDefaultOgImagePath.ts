@@ -1,5 +1,6 @@
 import type { ResolvedAstroPaperConfig } from "@/types/config";
 import { getAssetPath } from "./withBase";
+import { ogImageVersion } from "./ogImageVersion";
 
 const publicFiles = import.meta.glob("/public/*", { eager: false });
 
@@ -15,7 +16,8 @@ function existsInPublic(filename: string): boolean {
  *
  * Behavior:
  * - When `features.dynamicOgImage` is enabled, prefers `public/{site.ogImage}` when present,
- *   otherwise falls back to the generated `/og.png`.
+ *   otherwise falls back to the generated `/og.png`, with a `?v=` version that
+ *   changes when the text on the image changes.
  * - When disabled, requires `public/{site.ogImage}` to exist.
  */
 export function resolveDefaultOgImagePath(
@@ -33,9 +35,12 @@ export function resolveDefaultOgImagePath(
   }
 
   if (config.features.dynamicOgImage) {
-    return existsInPublic(filename)
-      ? getAssetPath(filename)
-      : getAssetPath("og.png");
+    if (existsInPublic(filename)) return getAssetPath(filename);
+
+    // Versioned by the text drawn in src/pages/og.png.ts.
+    const { title, description, url } = config.site;
+    const version = ogImageVersion(title, description, new URL(url).hostname);
+    return `${getAssetPath("og.png")}?v=${version}`;
   }
 
   if (!existsInPublic(filename)) {
